@@ -70,14 +70,20 @@
 			mtdids = "nmbm0=nmbm0";
 			mtdparts = "nmbm0:1024k(bl2),512k(u-boot-env),2048k(Factory),256k(bdinfo),2048k(fip),475776k(ubi)";
 		};
-               
+
 		layout@8 {
+			label = "512MB-474M";
+			mtdids = "nmbm0=nmbm0";
+			mtdparts = "nmbm0:1024k(bl2),512k(u-boot-env),2048k(Factory),256k(bdinfo),2048k(fip),485632k(ubi)";
+		};
+               
+		layout@9 {
 			label = "512MB-480M";
 			mtdids = "nmbm0=nmbm0";
 			mtdparts = "nmbm0:1024k(bl2),512k(u-boot-env),2048k(Factory),256k(bdinfo),2048k(fip),492160k(ubi)";
 		};
         
-		layout@9 {
+		layout@10 {
 			label = "512MB-496M";
 			mtdids = "nmbm0=nmbm0";
 			mtdparts = "nmbm0:1024k(bl2),512k(u-boot-env),2048k(Factory),256k(bdinfo),2048k(fip),507904k(ubi)";
@@ -137,7 +143,6 @@
 		phy0: ethernet-phy@0 {
 			compatible = "ethernet-phy-id03a2.9461";
 			reg = <0x0>;
-			phy-mode = "gmii";
 		};
 	};
 };
