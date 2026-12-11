@@ -30,19 +30,19 @@
 		};
 
 		layout@1 {
-			label = "256MB（112MB)";
+			label = "128MB（112MB)";
 			mtdids = "nmbm0=nmbm0";
 			mtdparts = "nmbm0:1024k(bl2),512k(u-boot-env),2048k(Factory),256k(bdinfo),2048k(fip),114688k(ubi)";
 		};
 
 		layout@2 {
-			label = "256MB（114MB)";
+			label = "128MB（114MB)";
 			mtdids = "nmbm0=nmbm0";
 			mtdparts = "nmbm0:1024k(bl2),512k(u-boot-env),2048k(Factory),256k(bdinfo),2048k(fip),116736k(ubi)";
 		};
 
 		layout@3  {
-			label = "256MB（122MB)";
+			label = "128MB（122MB)";
 			mtdids = "nmbm0=nmbm0";
 			mtdparts = "nmbm0:1024k(bl2),512k(u-boot-env),2048k(Factory),256k(bdinfo),2048k(fip),125184k(ubi)";
 		};
@@ -60,19 +60,19 @@
 		};
         
 		layout@6 {
-			label = "512MB(474MB)";
+			label = "512MB(464MB)";
 			mtdids = "nmbm0=nmbm0";
 			mtdparts = "nmbm0:1024k(bl2),512k(u-boot-env),2048k(Factory),256k(bdinfo),2048k(fip),475776k(ubi)";
 		};
                
 		layout@7 {
-			label = "512MB(490MB)";
+			label = "512MB(480MB)";
 			mtdids = "nmbm0=nmbm0";
-			mtdparts = "nmbm0:1024k(bl2),512k(u-boot-env),2048k(Factory),256k(bdinfo),2048k(fip),492160k(ubi)";
+				mtdparts = "nmbm0:1024k(bl2),512k(u-boot-env),2048k(Factory),256k(bdinfo),2048k(fip),492160k(ubi)";
 		};
         
 		layout@8 {
-			label = "512MB(506MB）";
+			label = "512MB(496MB）";
 			mtdids = "nmbm0=nmbm0";
 			mtdparts = "nmbm0:1024k(bl2),512k(u-boot-env),2048k(Factory),256k(bdinfo),2048k(fip),507904k(ubi)";
 		};
