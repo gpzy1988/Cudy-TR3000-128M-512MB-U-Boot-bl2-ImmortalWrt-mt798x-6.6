@@ -24,61 +24,61 @@
 
 	mtd-layout {
 		layout@0 {
-			label = "adaptive(-)";
+			label = "default";
 			mtdids = "nmbm0=nmbm0";
 			mtdparts = "nmbm0:1024k(bl2),512k(u-boot-env),2048k(Factory),256k(bdinfo),2048k(fip),-(ubi)";
 		};
 
 		layout@1 {
-			label = "112m";
+			label = "256MB（112MB)";
 			mtdids = "nmbm0=nmbm0";
 			mtdparts = "nmbm0:1024k(bl2),512k(u-boot-env),2048k(Factory),256k(bdinfo),2048k(fip),114688k(ubi)";
 		};
 
 		layout@2 {
-			label = "114m";
+			label = "256MB（114MB)";
 			mtdids = "nmbm0=nmbm0";
 			mtdparts = "nmbm0:1024k(bl2),512k(u-boot-env),2048k(Factory),256k(bdinfo),2048k(fip),116736k(ubi)";
 		};
 
 		layout@3  {
-			label = "122m";
+			label = "256MB（122MB)";
 			mtdids = "nmbm0=nmbm0";
 			mtdparts = "nmbm0:1024k(bl2),512k(u-boot-env),2048k(Factory),256k(bdinfo),2048k(fip),125184k(ubi)";
 		};
 
 		layout@4 {
-			label = "230m";
+			label = "256MB（230MB)";
 			mtdids = "nmbm0=nmbm0";
 			mtdparts = "nmbm0:1024k(bl2),512k(u-boot-env),2048k(Factory),256k(bdinfo),2048k(fip),235520k(ubi)";
 		};
 
 		layout@5 {
-			label = "250m";
+			label = "256MB（250MB)";
 			mtdids = "nmbm0=nmbm0";
 			mtdparts = "nmbm0:1024k(bl2),512k(u-boot-env),2048k(Factory),256k(bdinfo),2048k(fip),256000k(ubi)";
 		};
         
 		layout@6 {
-			label = "474m";
+			label = "512MB(474MB)";
 			mtdids = "nmbm0=nmbm0";
 			mtdparts = "nmbm0:1024k(bl2),512k(u-boot-env),2048k(Factory),256k(bdinfo),2048k(fip),475776k(ubi)";
 		};
                
 		layout@7 {
-			label = "490m";
+			label = "512MB(490MB)";
 			mtdids = "nmbm0=nmbm0";
 			mtdparts = "nmbm0:1024k(bl2),512k(u-boot-env),2048k(Factory),256k(bdinfo),2048k(fip),492160k(ubi)";
 		};
         
 		layout@8 {
-			label = "506m";
+			label = "512MB(506MB）";
 			mtdids = "nmbm0=nmbm0";
 			mtdparts = "nmbm0:1024k(bl2),512k(u-boot-env),2048k(Factory),256k(bdinfo),2048k(fip),507904k(ubi)";
 		};
 
 		layout@9 {
-			label = "default";
+			label = "default（64MB）";
 			mtdids = "nmbm0=nmbm0";
 			mtdparts = "nmbm0:1024k(bl2),512k(u-boot-env),2048k(Factory),256k(bdinfo),2048k(fip),65536k(ubi)";
 		};
