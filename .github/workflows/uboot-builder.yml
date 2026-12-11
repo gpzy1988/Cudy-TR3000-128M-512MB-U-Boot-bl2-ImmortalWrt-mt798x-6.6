@@ -58,7 +58,7 @@ jobs:
           sudo -E apt -yqq autoremove --purge
           sudo -E apt -yqq autoclean
           sudo -E apt -yqq clean
-          sudo -E apt -yqq install dos2unix bison build-essential device-tree-compiler flex gcc-aarch64-linux-gnu libssl-dev qemu-user-static gcc-aarch64-linux-gnu build-essential flex bison libssl-dev device-tree-compiler qemu-user-static nodejs npm
+          sudo -E apt -yqq install dos2unix bison build-essential device-tree-compiler flex gcc-aarch64-linux-gnu libssl-dev qemu-user-binfmt gcc-aarch64-linux-gnu build-essential flex bison libssl-dev device-tree-compiler qemu-user-binfmt nodejs npm
           sudo -E systemctl daemon-reload
           sudo -E timedatectl set-timezone "Asia/Shanghai"
 
@@ -95,7 +95,7 @@ jobs:
           fi
           cd ./wrt/
           mkdir -p ./upload/
-      
+  
           # 2. 设置日期变量
           WRT_DATE=$(TZ=UTC-8 date +"%y.%m.%d")
           echo "WRT_DATE=$WRT_DATE" >> $GITHUB_ENV
@@ -112,7 +112,7 @@ jobs:
               echo "Renaming: $BASENAME -> $NEW_FILE"
               mv -f "$FILE" "./upload/$NEW_FILE"
           done
-    
+  
           # 4. 检查是否移动了文件
           FILE_COUNT=$(ls -1 ./upload/ 2>/dev/null | wc -l)
           echo "Moved $FILE_COUNT files to ./upload/"
@@ -127,7 +127,7 @@ jobs:
 
           # 生成 release 信息
           cat > release.txt << EOF
-          ## 📦 Uboot 固件发布
+          ## 📦 U-Boot 固件发布
 
           **🏷️ 版本:** $RELEASE_TAG
           **📦 源码仓库:** $WRT_REPO
