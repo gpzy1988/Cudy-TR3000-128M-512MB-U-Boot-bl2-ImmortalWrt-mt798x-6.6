@@ -76,7 +76,8 @@
 			mtdids = "nmbm0=nmbm0";
 			mtdparts = "nmbm0:1024k(bl2),512k(u-boot-env),2048k(Factory),256k(bdinfo),2048k(fip),485632k(ubi)";
 		};
-               
+
+		/*
 		layout@9 {
 			label = "512MB-480M";
 			mtdids = "nmbm0=nmbm0";
@@ -88,6 +89,7 @@
 			mtdids = "nmbm0=nmbm0";
 			mtdparts = "nmbm0:1024k(bl2),512k(u-boot-env),2048k(Factory),256k(bdinfo),2048k(fip),507904k(ubi)";
 		};
+		*/
 
 	};
 
