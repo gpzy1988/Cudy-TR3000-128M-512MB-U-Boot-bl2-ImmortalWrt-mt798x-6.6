@@ -78,7 +78,7 @@
 		};
 
 		layout@9 {
-			label = "default（64MB）";
+			label = "official（64MB）";
 			mtdids = "nmbm0=nmbm0";
 			mtdparts = "nmbm0:1024k(bl2),512k(u-boot-env),2048k(Factory),256k(bdinfo),2048k(fip),65536k(ubi)";
 		};
